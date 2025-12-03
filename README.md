@@ -1,2 +1,4 @@
-# balajar-github
-bismillah : semester v
+API Title: CRUD Data Buku
+Base URL: http://localhost/api-buku/
+Response Type: application/json
+Authentication: -
